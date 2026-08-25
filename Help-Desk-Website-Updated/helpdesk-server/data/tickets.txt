@@ -1,0 +1,240 @@
+Ticket ID: 15
+Title: Mouse required
+Description: I need mouse urgently
+Category: Hardware
+Created By: Bilal
+Requester Email: 123123@transsion.com
+Assigned To: Tayyab Jamil
+Priority: High
+Status: Resolved
+Resolution Notes: Come and take
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-24T11:50:51.613Z
+Updated At: 2026-08-24T11:53:18.409Z
+----------------------------------
+Ticket ID: 14
+Title: Internet issue
+Description: gggg
+Category: Network
+Created By: Bilal
+Requester Email: 123123@transsion.com
+Assigned To: Muhammad Abubakar
+Priority: Medium
+Status: Resolved
+Resolution Notes: Resolved
+Admin Remarks: Wait 2 hours
+Admin Remarks By: Muhammad Abubakar
+Admin Remarks At: 2026-08-22T05:38:33.193Z
+Created At: 2026-08-22T05:35:54.529Z
+Updated At: 2026-08-22T05:38:40.817Z
+----------------------------------
+Ticket ID: 13
+Title: internet
+Description: qqqqqq
+Category: Network
+Created By: Amjad
+Requester Email: 1234@transsion.com
+Assigned To: Rameen Shahid
+Priority: Medium
+Status: Resolved
+Resolution Notes: hello
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-21T11:41:23.169Z
+Updated At: 2026-08-21T11:43:35.940Z
+----------------------------------
+Ticket ID: 12
+Title: internet issue
+Description: iiiii
+Category: Network
+Created By: Amjad
+Requester Email: 1234@transsion.com
+Assigned To: Mughess Khalid
+Priority: Urgent
+Status: Resolved
+Resolution Notes: solved
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-21T08:36:27.926Z
+Updated At: 2026-08-21T08:36:59.357Z
+----------------------------------
+Ticket ID: 11
+Title: Laptop issue
+Description: Now working properly
+Category: Hardware
+Created By: Amjad
+Requester Email: 1234@transsion.com
+Assigned To: Mughess Khalid
+Priority: Medium
+Status: In Progress
+Resolution Notes: 
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-21T04:53:15.427Z
+Updated At: 2026-08-21T04:55:16.506Z
+----------------------------------
+Ticket ID: 10
+Title: Mouse Required
+Description: I need a mouse.
+Category: Hardware
+Created By: Amjad
+Requester Email: 1234@transsion.com
+Assigned To: Mughess Khalid
+Priority: High
+Status: Resolved
+Resolution Notes: Received
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-21T04:42:53.072Z
+Updated At: 2026-08-21T04:43:33.500Z
+----------------------------------
+Ticket ID: 9
+Title: Internet issue
+Description: my internet is not working properly.
+Category: Network
+Created By: Ahmed
+Requester Email: 123456789@transsion.com
+Assigned To: Mughess Khalid
+Priority: High
+Status: Resolved
+Resolution Notes: Now internet is working properly.
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-21T04:40:50.846Z
+Updated At: 2026-08-21T04:41:49.117Z
+----------------------------------
+Ticket ID: 8
+Title: Mouse
+Description: .....
+Category: Hardware
+Created By: Ahmed
+Requester Email: 1122334455@transsion.com
+Assigned To: Mughess Khalid
+Priority: Medium
+Status: Resolved
+Resolution Notes: Solved
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-20T06:10:26.197Z
+Updated At: 2026-08-21T04:43:45.123Z
+----------------------------------
+Ticket ID: 7
+Title: Internet Issue
+Description: My internet is not working properly
+Category: Network
+Created By: Ahmed
+Requester Email: 1122334455@transsion.com
+Assigned To: Admin
+Priority: Urgent
+Status: In Progress
+Resolution Notes: 
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-08-20T06:06:50.065Z
+Updated At: 2026-08-20T06:08:16.128Z
+----------------------------------
+Ticket ID: 6
+Title: Mouses required
+Description: kkkkkk
+Category: Hardware
+Created By: Abdul Basit
+Requester Email: abdul_basit@transsion.com
+Assigned To: Admin
+Priority: High
+Status: In Progress
+Resolution Notes: 
+Admin Remarks: Come and reeceive
+Admin Remarks By: Muhammad Abubakar
+Admin Remarks At: 2026-08-07T05:17:32.544Z
+Created At: 2026-08-07T05:16:32.478Z
+Updated At: 2026-08-07T05:17:32.544Z
+----------------------------------
+Ticket ID: 5
+Title: Internet issue
+Description: Internet is not working properly
+Category: Network
+Created By: Ahmed
+Requester Email: ahmed1234@transsion.com
+Assigned To: Admin
+Priority: Medium
+Status: In Progress
+Resolution Notes: 
+Admin Remarks: Ok we will solve it as soon as possible
+Admin Remarks By: Abubakar
+Admin Remarks At: 2026-07-30T05:00:47.951Z
+Created At: 2026-07-30T04:57:18.413Z
+Updated At: 2026-07-30T05:00:47.951Z
+----------------------------------
+Ticket ID: 4
+Title: Internet issue
+Description: Internet is not working properly
+Category: Network
+Created By: Akmal
+Requester Email: akmal12@transsion.com
+Assigned To: Mughees
+Priority: High
+Status: Resolved
+Resolution Notes: 
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-07-28T12:06:47.202Z
+Updated At: 2026-07-28T12:07:19.206Z
+----------------------------------
+Ticket ID: 3
+Title: Internet Issue
+Description: Slow Internet.
+Category: Network
+Created By: Abdul Basit
+Requester Email: abdul_basit@transsion.com
+Assigned To: Shahid
+Priority: High
+Status: Resolved
+Resolution Notes: 
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-07-24T10:53:53.733Z
+Updated At: 2026-07-24T11:09:54.180Z
+----------------------------------
+Ticket ID: 2
+Title: Laptop issue
+Description: There is issue with my laptop. Kindly check it.
+Category: Software
+Created By: Ali
+Requester Email: ali@transsion.com
+Assigned To: Shahid
+Priority: High
+Status: Resolved
+Resolution Notes: 
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-07-24T09:33:28.717Z
+Updated At: 2026-07-24T11:09:53.559Z
+----------------------------------
+Ticket ID: 1
+Title: Mouses Reuired
+Description: I required 100 mouses
+Category: Hardware
+Created By: Ali
+Requester Email: ali@transsion.com
+Assigned To: Shahid
+Priority: Medium
+Status: Closed
+Resolution Notes: 
+Admin Remarks: 
+Admin Remarks By: 
+Admin Remarks At: 
+Created At: 2026-07-24T07:16:57.443Z
+Updated At: 2026-07-30T04:58:05.991Z
+----------------------------------
